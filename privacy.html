@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Pinpoint Leads</title>
+<style>
+  :root {
+    --ink: #18181b;
+    --body: #3f3f46;
+    --muted: #71717a;
+    --rule: #e4e4e7;
+    --accent: #2563eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 64px 24px 96px;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--body);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 660px; margin: 0 auto; }
+  h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 6px;
+  }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 40px; }
+  h2 {
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 40px 0 10px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  strong { color: var(--ink); font-weight: 600; }
+  a { color: var(--accent); }
+  .lead {
+    font-size: 17px;
+    color: var(--ink);
+    border-left: 3px solid var(--accent);
+    padding-left: 18px;
+    margin-bottom: 36px;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    font-size: 14px;
+    color: var(--muted);
+  }
+  @media (max-width: 600px) { body { padding: 40px 20px 64px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Pinpoint Leads browser extension · Last updated 31 August 2026</p>
+
+  <p class="lead">
+    Pinpoint Leads runs entirely in your browser. Everything it collects stays on
+    your own computer. There is no Pinpoint Leads server, no account, and no
+    analytics — we never receive your leads, your searches, or anything else.
+  </p>
+
+  <h2>What the extension collects</h2>
+  <p>
+    When you run a search, Pinpoint Leads reads business listings from the Google
+    search or Maps results page you have open, and optionally opens each
+    business's own website to look for published contact details. It collects:
+  </p>
+  <ul>
+    <li>Business names, categories and locations</li>
+    <li>Publicly listed email addresses, phone numbers and website addresses</li>
+    <li>Publicly listed social media links</li>
+  </ul>
+  <p>
+    This is business contact information published openly on the web. The
+    extension does not collect personal browsing history, does not read pages you
+    have not asked it to read, and does not run on any site other than Google
+    search and Maps unless you explicitly grant permission for a search.
+  </p>
+
+  <h2>Where your data is stored</h2>
+  <p>
+    Collected leads and your settings are saved locally using your browser's own
+    storage (<strong>chrome.storage.local</strong>). This data never leaves your
+    device. It is not uploaded, backed up, synced or transmitted anywhere.
+  </p>
+  <p>
+    When you export a CSV, the file is generated on your computer from data
+    already in the extension and saved straight to your downloads folder.
+  </p>
+
+  <h2>Permissions and why they are needed</h2>
+  <ul>
+    <li><strong>Google search and Maps access</strong> — to read the business
+      listings on the results page you have open.</li>
+    <li><strong>Access to other websites</strong> — requested only when you start
+      a contact search, because a business's website could be at any address.
+      Chrome asks you once; declining leaves the rest of the extension working.</li>
+    <li><strong>Tabs and scripting</strong> — to open each business's site in a
+      background tab and read its contact details, then close it.</li>
+    <li><strong>Storage</strong> — to keep your leads and settings between
+      sessions.</li>
+    <li><strong>Downloads</strong> — to save your CSV export.</li>
+  </ul>
+
+  <h2>Optional AI features</h2>
+  <p>
+    Some features can use Anthropic's Claude API. These are off by default and do
+    nothing unless you enter your own Anthropic API key in Settings.
+  </p>
+  <p>
+    If you do, your key is stored locally on your device and requests go directly
+    from your browser to Anthropic — they do not pass through us, and we never
+    see your key or the content of those requests. The extension ships with no
+    key of its own. Anthropic's handling of that data is covered by their own
+    privacy policy at
+    <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.
+  </p>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not sell or share your data with anyone.</li>
+    <li>We do not use your data for advertising or profiling.</li>
+    <li>We do not use it to assess creditworthiness or for lending.</li>
+    <li>We do not use it for anything unrelated to finding you business leads.</li>
+    <li>We run no analytics, trackers or telemetry of any kind.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>
+    Clear your saved leads from within the extension at any time. Uninstalling
+    Pinpoint Leads removes all of its stored data from your browser permanently.
+    Since we hold nothing on our side, there is nothing to request deletion of.
+  </p>
+
+  <h2>Using the data responsibly</h2>
+  <p>
+    Contact details collected with this extension are business information, and
+    how you use them is subject to the marketing and data protection laws where
+    you and your recipients are based — in the UK and EU, the UK GDPR, GDPR and
+    PECR. You are the data controller for anything you collect and send. Keep a
+    lawful basis for your outreach, honour opt-outs, and identify yourself in
+    every message.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this address
+    with a new date at the top.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy or about your data:
+    <a href="mailto:support@pinpointleads.app">support@pinpointleads.app</a>
+  </p>
+
+  <footer>
+    Pinpoint Leads is not affiliated with, endorsed by, or connected to Google
+    LLC or Anthropic PBC.
+  </footer>
+
+</main>
+</body>
+</html>
